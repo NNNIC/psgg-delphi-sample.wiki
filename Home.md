@@ -30,3 +30,32 @@ Welcome to the psgg-delphi-sample wiki!
 > (2) Run  
 >> ![a1](https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/a1.png)
 
+## 4. Make Branch 
+> (1) Create new states as below    
+>> ![b0](https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/b0.png)  
+> (2) Modify the implementation source file.  
+>> 1. Add uses "System.DateUtils,SysUtils"
+>> 2. Add "select_yes_no" declearation.  
+<pre>
+uses StateManagerUnit,System.DateUtils,SysUtils; // modified
+type TestControl = class(StateManager)
+  protected
+    fbYesNo : boolean;
+    procedure br_YES(const st: string);
+    procedure br_NO(const st: string);
+    procedure select_yes_no;                    // added
+</pre>  
+>> 3. Add "select_yes_no" implementaion
+<pre>
+procedure TestControl.select_yes_no;
+var i : integer;
+begin
+  i := MilliSecondOf( Now );
+
+  WriteLn(i);
+
+  fbYesNo := (i mod 2) = 0;
+end;
+</pre>
+
+
