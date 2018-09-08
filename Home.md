@@ -18,6 +18,7 @@ Welcome to the psgg-delphi-sample wiki!
 > (6) Create.
 
 ## 2. Copy "reference/Project01.dpr" to the source folder (c:\hoge).
+
 > (1) Double-click c:\hoge\Project01.dpr" to launch Delphi IDE.
 > (2) Debug-run the project with no error.
 > (3) Create 
