@@ -25,9 +25,7 @@ Welcome to the psgg-delphi-sample wiki!
 
 ## 3. Print "Hallo World".
 > (1) Create a new state and input the below in 'input' cell.  
-> <pre>
-   WriteLn('Hello World');
-</pre>
+> <pre>  WriteLn('Hello World'); </pre>  
 >> ![a0](https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/a0.png)  
 > (2) Run  
 >> ![a1](https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/a1.png)
