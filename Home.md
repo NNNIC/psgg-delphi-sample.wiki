@@ -32,10 +32,11 @@ Welcome to the psgg-delphi-sample wiki!
 
 ## 4. Make Branch 
 > (1) Create new states as below    
->> ![b0](https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/b0.png)  
+<img src="https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/b0.png" width="1800px" />  
+  
 > (2) Modify the implementation source file.  
->> 1. Add uses "System.DateUtils,SysUtils"
->> 2. Add "select_yes_no" declearation.  
+>> 1. Add uses "System.DateUtils,SysUtils"  
+>> 2. Add "select_yes_no" declearation.   
 <pre>
 uses StateManagerUnit,System.DateUtils,SysUtils; // modified
 type TestControl = class(StateManager)
@@ -57,5 +58,7 @@ begin
   fbYesNo := (i mod 2) = 0;
 end;
 </pre>
+> (3) Run  
+>> ![b1](https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/b1.png)
 
 
