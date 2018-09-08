@@ -32,6 +32,7 @@ Welcome to the psgg-delphi-sample wiki!
 
 ## 4. Make Branch 
 > (1) Create new states as below    
+> https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/b0.png  
 <img src="https://github.com/NNNIC/psgg-delphi-sample/raw/master/wiki/b0.png" width="1800px" />  
   
 > (2) Modify the implementation source file.  
